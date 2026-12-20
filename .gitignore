@@ -1,0 +1,45 @@
+# Unity generated state and local builds
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/[Bb]uild/
+/[Bb]uilds/
+/AssetBundles/
+/ExportedObj/
+/sysinfo.txt
+*.app/
+*.unitypackage
+*.apk
+*.aab
+*.ipa
+*.pdb
+*.mdb
+
+# Local IDE and OS files
+.vscode/
+.idea/
+.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.userprefs
+*.suo
+*.pidb
+*.booproj
+*.opendb
+*.VC.db
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+*.keystore
+*.jks
+*.p12
+*.pfx
